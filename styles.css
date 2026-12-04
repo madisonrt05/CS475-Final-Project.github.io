@@ -1,0 +1,157 @@
+body {
+  background-color: #111827;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 25px;
+}
+
+header {
+  background-color: #1f2937;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+h1 {
+  color: #f9fafb;
+  font-size: 30px;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+p {
+  color: #f9fafb;
+  font-size: 15px;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Dashboard container */
+#container {
+  background-color: #1f2937;
+  padding: 25px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+
+/* Chart titles */
+h3 {
+  color: #f9fafb;
+  font-size: 20px;
+  margin-top: 30px;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+/* Dropdown */
+#region-select {
+  background-color: #374151;
+  color: #f9fafb;
+  border: 1px solid #4b5563;
+  border-radius: 6px;
+  padding: 10px 14px;
+  font-size: 15px;
+  cursor: pointer;
+  outline: none;
+}
+
+
+#region-select:hover {
+  border-color: #60a5fa;
+}
+
+#region-select:focus {
+  border-color: #3b82f6;
+}
+
+/* SVG charts */
+svg {
+  background-color: #1f2937;
+  border-radius: 8px;
+  overflow: visible;
+  margin-bottom: 30px;
+}
+
+/* Axis lines */
+.domain,
+.tick line {
+  stroke: #6b7280;
+}
+
+/* Axis labels */
+.tick text {
+  fill: #d1d5db;
+  font-size: 12px;
+}
+
+.grid path {
+  stroke-width: 0;
+}
+
+/* Line chart */
+.line {
+  fill: none;
+  stroke: #fbbf24;
+  stroke-width: 3px;
+}
+
+/* Bar charts */
+.bar {
+  opacity: 0.9;
+  transition: opacity 0.2s ease;
+}
+
+.bar:hover {
+  opacity: 1;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111827;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #4b5563;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6b7280;
+}
+
+.year-tooltip {
+  position: fixed;
+  background-color: #111827;
+  color: #f9fafb;
+  padding: 15px;
+  border: 1px solid #4b5563;
+  border-radius: 8px;
+  font-size: 13px;
+  pointer-events: none;
+  z-index: 9999;
+  min-width: 200px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  transition: opacity 0.15s ease;
+}
+
+.year-tooltip strong {
+  color: #fbbf24;
+}
+
+.year-tooltip p {
+  margin: 8px 0;
+  color: #d1d5db;
+}
+
+.year-tooltip hr {
+  border: 0;
+  border-top: 1px solid #4b5563;
+  margin: 10px 0;
+}

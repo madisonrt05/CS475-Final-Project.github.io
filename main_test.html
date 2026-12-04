@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dead and Missing Migrants</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <main class="dashboard">
+      <header class="dashboard-header">
+        <div>
+          <h1>Dead and Missing Migrants by Region</h1>
+          <p>
+            Choose a Geographic region from the drop down to view filtered data.
+          </p>
+        </div>
+      </header>
+
+      <div class="controls">
+        <select id="region-select"></select>
+      </div>
+
+      <div id="container"></div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+    <script type="module" src="missing_migrants_d3.js"></script>
+  </body>
+</html>
